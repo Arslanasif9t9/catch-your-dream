@@ -11,7 +11,7 @@ Pakistan ke customers ke liye ek premium, English-language online store banana j
 - Storefront language: English.
 - Customer accounts: naam, phone, saved addresses aur preferences jaisi customer-owned profile details rakhni hain.
 - Build order: pehle customer-facing frontend; uske baad backend aur admin panel.
-- AI assistant: admin setting se control hoga; off par customers ko bilkul nazar nahi aayega, on par available hoga. Pehli dafa default on/off abhi confirm hona baqi hai.
+- AI assistant: admin setting se control hoga; off par customers ko bilkul nazar nahi aayega, on par available hoga. Pehli dafa default ON hoga; admin baad mein is setting ko OFF/ON kar sakega.
 
 ## Build order
 
@@ -44,7 +44,7 @@ Frontend review ke baad Lovable Cloud enable karke secure, persistent store data
 - Products, variants, category assignment (sirf teen allowed families), photos, prices, stock, collections aur product details manage karna.
 - Orders, customer records, delivery status, promo codes aur basic store reports dekhna/manage karna.
 - Store settings: Pakistan/PKR launch values, shipping rules, return/contact information aur checkout configuration.
-- AI assistant ka on/off switch. Assistant off ho to customer pages par launcher ya chat panel render nahi hoga; on ho to customer-facing entry point dikhaya jayega. Default state user ke pending jawab ke mutabiq set hogi.
+- AI assistant ka on/off switch. Assistant off ho to customer pages par launcher ya chat panel render nahi hoga; on ho to customer-facing entry point dikhaya jayega. Default state ON hogi; admin baad mein OFF ya ON kar sakega.
 
 ### 5. Real checkout aur order workflow
 - Frontend phase mein checkout sirf visual/demo hoga; koi fake card collection ya real payment nahi.
@@ -57,7 +57,7 @@ Frontend review ke baad Lovable Cloud enable karke secure, persistent store data
 - Jawab product catalog aur approved store information se: product details, material/care/size, category guidance, delivery/returns information aur site navigation.
 - Recommendations ko available products se link karna; unavailable detail par andaza na lagana, balkeh saaf kehna ke information confirm nahi.
 - Admin toggle ka server-side rule actual access ko control karega; frontend se toggle chhupana akela security/control mechanism nahi hoga.
-- Default ON/OFF state pending hai; jawab ke baad plan mein final ki jayegi.
+- Default ON hoga; admin baad mein ise OFF ya ON kar sakega.
 
 ### 7. Quality checks aur launch tayyari
 - Desktop/tablet/mobile par main shopping journeys: browse → product → cart → checkout; account, saved address aur wishlist flows.
@@ -75,5 +75,3 @@ Premium-magazine jaisa storefront: expressive photography, uncluttered layouts, 
 - AI Gateway integration assistant phase mein add hogi; implementation se pehle current SDK guide aur model availability verify ki jayegi.
 - Payment aur delivery provider abhi choose nahi kiye gaye; Pakistan/PKR aur actual merchant setup ke mutabiq backend phase mein confirm honge.
 
-## Abhi pending faisla
-- Assistant ki admin setting pehli baar banne par default ON ho ya OFF.
