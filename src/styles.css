@@ -42,29 +42,29 @@
 
 :root {
   --radius: 0.5rem;
-  --background: oklch(0.985 0.008 20);
-  --foreground: oklch(0.16 0.015 20);
-  --card: oklch(1 0.002 20);
-  --card-foreground: oklch(0.16 0.015 20);
+  --background: oklch(0.975 0.012 82);
+  --foreground: oklch(0.2 0.025 315);
+  --card: oklch(0.995 0.006 82);
+  --card-foreground: oklch(0.2 0.025 315);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.16 0.015 20);
-  --primary-foreground: oklch(0.985 0.008 20);
-  --secondary: oklch(0.945 0.024 18);
-  --secondary-foreground: oklch(0.2 0.018 20);
-  --muted: oklch(0.955 0.014 20);
-  --muted-foreground: oklch(0.46 0.02 20);
-  --accent: oklch(0.93 0.032 18);
-  --accent-foreground: oklch(0.2 0.018 20);
-  --copper: oklch(0.62 0.095 40);
-  --copper-foreground: oklch(0.985 0.008 20);
-  --blush: oklch(0.92 0.035 16);
-  --obsidian: oklch(0.14 0.012 20);
+  --primary: oklch(0.2 0.03 315);
+  --primary-foreground: oklch(0.975 0.012 82);
+  --secondary: oklch(0.925 0.02 82);
+  --secondary-foreground: oklch(0.24 0.028 315);
+  --muted: oklch(0.945 0.014 82);
+  --muted-foreground: oklch(0.47 0.022 315);
+  --accent: oklch(0.91 0.024 82);
+  --accent-foreground: oklch(0.24 0.028 315);
+  --copper: oklch(0.69 0.075 78);
+  --copper-foreground: oklch(0.2 0.025 315);
+  --blush: oklch(0.91 0.026 66);
+  --obsidian: oklch(0.18 0.03 315);
   --destructive: oklch(0.55 0.22 25);
-  --destructive-foreground: oklch(0.985 0.008 20);
-  --border: oklch(0.89 0.018 20);
-  --input: oklch(0.89 0.018 20);
-  --ring: oklch(0.62 0.095 40);
+  --destructive-foreground: oklch(0.975 0.012 82);
+  --border: oklch(0.87 0.017 82);
+  --input: oklch(0.87 0.017 82);
+  --ring: oklch(0.69 0.075 78);
 }
 
 @layer base {
@@ -109,15 +109,15 @@
 }
 
 .animate-fade-up {
-  animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-fade-up-delay {
-  animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-fade-up-delay-2 {
-  animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-slow-zoom {

@@ -123,17 +123,19 @@ function HomePage() {
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-          <a href="#top" className="flex items-center gap-3">
+          <a href="#top" className="flex min-w-0 items-center gap-2 sm:gap-3">
             <img
               src="/catch-your-dreams-logo.webp"
               alt="Catch Your Dreams logo"
-              className="h-10 w-10 rounded-full object-cover ring-1 ring-copper/40"
+              width={48}
+              height={48}
+              className="h-9 w-9 shrink-0 rounded-full object-cover ring-1 ring-copper/50 sm:h-10 sm:w-10"
             />
-            <div className="hidden sm:block">
-              <p className="font-display text-lg leading-none tracking-wide text-foreground">
+            <div className="min-w-0">
+              <p className="truncate font-display text-base leading-none tracking-wide text-foreground sm:text-lg">
                 Catch Your Dreams
               </p>
-              <p className="mt-0.5 text-[10px] uppercase tracking-[0.24em] text-copper">
+              <p className="mt-1 hidden text-[10px] uppercase tracking-[0.2em] text-copper sm:block">
                 Jewellery · Apparel · Blooms
               </p>
             </div>
@@ -201,32 +203,39 @@ function HomePage() {
           <div className="absolute inset-0">
             <img
               src="/images/dreams-editorial.webp"
-              alt="Catch Your Dreams editorial showcase"
-              className="h-full w-full animate-slow-zoom object-cover opacity-55"
+              alt=""
+              width={1600}
+              height={1000}
+              fetchPriority="high"
+              className="h-full w-full animate-slow-zoom object-cover object-[62%_center] opacity-70"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-obsidian/30" />
+            <div className="absolute inset-0 bg-linear-to-r from-obsidian/90 via-obsidian/52 to-obsidian/12" />
+            <div className="absolute inset-0 bg-linear-to-t from-obsidian/35 via-transparent to-obsidian/10" />
           </div>
 
-          <div className="relative mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-end px-4 py-16 sm:px-6 md:py-24">
-            <div className="max-w-2xl">
+          <div
+            className="relative mx-auto flex max-w-6xl flex-col justify-center px-4 py-16 sm:px-6 md:py-20"
+            style={{ minHeight: "min(76svh, 760px)" }}
+          >
+            <div className="max-w-[680px]">
               <p className="animate-fade-up inline-flex items-center gap-2 text-xs uppercase tracking-[0.3em] text-blush">
                 <Sparkles className="h-3.5 w-3.5 text-copper" />
-                Curated Luxury · Pakistan
+                A thoughtful edit · Pakistan
               </p>
-              <h1 className="animate-fade-up-delay mt-4 font-display text-5xl font-normal leading-[1.04] tracking-tight text-background sm:text-6xl md:text-7xl">
-                Moments wrapped in grace &amp; glow
+              <h1 className="animate-fade-up-delay mt-5 font-display text-5xl font-normal leading-[0.98] tracking-tight text-background sm:text-6xl md:text-7xl">
+                A little wonder, wrapped beautifully.
               </h1>
               <p className="animate-fade-up-delay-2 mt-5 max-w-xl text-sm leading-relaxed text-background/85 sm:text-base">
-                Fine jewellery, stylish clothes, and hand-tied bouquets curated to turn
-                everyday gestures and grand celebrations into lasting keepsakes.
+                Discover keepsake jewellery, beautiful clothes, and hand-tied blooms —
+                thoughtfully chosen for the people and moments you love.
               </p>
 
               <div className="animate-fade-up-delay-2 mt-8 flex flex-wrap gap-3">
                 <a
                   href="#collection"
-                  className="inline-flex items-center gap-2 rounded-full bg-blush px-7 py-3 text-xs font-medium uppercase tracking-[0.2em] text-obsidian transition-transform hover:scale-[1.02]"
+                  className="inline-flex items-center gap-2 rounded-full bg-copper px-7 py-3 text-xs font-medium uppercase tracking-[0.2em] text-copper-foreground transition-transform hover:scale-[1.02]"
                 >
-                  Explore Collection
+                  Explore the Edit
                   <ArrowRight className="h-3.5 w-3.5" />
                 </a>
                 <a
@@ -269,6 +278,9 @@ function HomePage() {
                   <img
                     src={category.image}
                     alt={category.alt}
+                    width={800}
+                    height={1000}
+                    loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
@@ -348,6 +360,9 @@ function HomePage() {
                         <img
                           src={product.image}
                           alt={product.alt}
+                          width={800}
+                          height={1000}
+                          loading="lazy"
                           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />
                       </button>
@@ -425,6 +440,9 @@ function HomePage() {
           <img
             src="/catch-your-dreams-logo.webp"
             alt="Catch Your Dreams emblem"
+            width={96}
+            height={96}
+            loading="lazy"
             className="mx-auto h-20 w-20 rounded-full object-cover ring-1 ring-copper/40"
           />
           <p className="mt-6 text-xs uppercase tracking-[0.3em] text-copper">
@@ -469,6 +487,9 @@ function HomePage() {
             <img
               src="/catch-your-dreams-logo.webp"
               alt="Catch Your Dreams"
+              width={48}
+              height={48}
+              loading="lazy"
               className="h-10 w-10 rounded-full object-cover ring-1 ring-copper/40"
             />
             <div>
@@ -506,6 +527,8 @@ function HomePage() {
               <img
                 src={selectedProduct.image}
                 alt={selectedProduct.alt}
+                width={800}
+                height={1000}
                 className="h-full w-full object-cover"
               />
             </div>
@@ -620,6 +643,8 @@ function HomePage() {
                     <img
                       src={entry.product.image}
                       alt={entry.product.alt}
+                      width={64}
+                      height={80}
                       className="h-20 w-16 rounded-lg object-cover"
                     />
                     <div className="flex flex-1 flex-col">
